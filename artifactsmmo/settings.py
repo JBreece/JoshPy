@@ -12,3 +12,4 @@ with open("config.json", "r") as f:
 
 CHARACTERS = _config["characters"]
 DEFAULT_MAP = _config["default_map"]
+ACCOUNT_NAME = _config["account"]

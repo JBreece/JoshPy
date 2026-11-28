@@ -1,7 +1,9 @@
 {
     "characters": [
-        "D3US_af1"
+        "D3US_af1",
+        "D3US_af2"
     ],
     "default_map": "forest",
-    "loop_delay_seconds": 5
+    "loop_delay_seconds": 5,
+    "account": "D3US_af"
 }
