@@ -34,14 +34,9 @@ def update_characters():
                     config["characters"].append(char_name)
             json.dump(config, file, indent=4)
         os.replace("config.tmp", "config.json")
-        return True
             
     except Exception as e:
         print(f"❌ {e}")
-        return False
 
 if __name__ == "__main__":
-    if(update_characters()):
-        print("Updated character data successfully.")
-    else:
-        print("Failed to update character data.")
+    update_characters()
